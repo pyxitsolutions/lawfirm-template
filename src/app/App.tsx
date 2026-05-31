@@ -18,52 +18,52 @@ export default function App() {
       name: "Maria Concepcion R.",
       case: "Annulment Case",
       rating: 5,
-      text: "Sobrang helpful ng Santos & Reyes Law Offices! Ang kaso ko na annulment na akala ko ay imposible ay natapos na in less than 2 years. Professional, maasahan, at lagi silang available para sagutin ang aking mga katanungan. Highly recommended!",
+      text: "Nag-aatubili talaga ako mag-abogado noon — akala ko sobrang mahal at matagal. Pero si Atty. Santos, kinausap niya ako nang maayos, explain niya lahat. Hindi ko mapaniwalaan na tapos na ang annulment ko. Kung may ganito kayong situation, tawagan na ninyo agad.",
     },
     {
-      name: "Eduardo Santos Jr.",
+      name: "Eduardo M.",
       case: "Labor Dispute",
       rating: 5,
-      text: "Illegally dismissed ako ng aking employer. Ang team ng Santos & Reyes ay nag-handle ng aking case sa NLRC at nanalo kami! Hindi lang basta abogado ang nakita ko sa kanila — nakita ko ang tunay na pakikipaglaban para sa aking karapatan.",
+      text: "Tinanggal ako sa trabaho nang walang malinaw na dahilan pagkatapos ng 8 taon. Galit na galit ako pero hindi ko alam gagawin. Isang kaibigan ang nagturo sa akin kay Santos & Reyes — at nanalo kami sa NLRC. Nakatanggap na ako ng lahat ng dapat sa akin.",
     },
     {
-      name: "Ang Tian Kee Corporation",
+      name: "ATK Corporation",
       case: "Corporate Law",
       rating: 5,
-      text: "We've been working with Santos & Reyes for our corporate legal needs for 5 years now. Their expertise in business law and their responsive service makes them our go-to law firm. Atty. Reyes is exceptional in handling complex corporate matters.",
+      text: "Five years na kaming kliyente nila at hindi pa kami naghahanap ng iba. Atty. Reyes parang parte na ng aming team — nagte-text pa siya kung may bagong update sa batas na relevant sa aming business. Hindi ka makakahanap ng ganyang klase ng service sa lahat.",
     },
     {
-      name: "Ligaya Fernandez",
+      name: "Ligaya F.",
       case: "Real Estate Dispute",
       rating: 5,
-      text: "Nalutas nila ang aming property dispute na nagtagal ng maraming taon. Ang kanilang kaalaman sa real estate law ay kahanga-hanga. Transparent sila sa lahat ng proseso at laging updated kami sa status ng aming kaso.",
+      text: "Seven years kaming nag-aaway sa property na iyon bago kami pumunta sa Santos & Reyes. Akala namin walang katapusan na ito. Sa loob ng halos isang taon, naresolba na. Sana mas maaga pa kaming pumunta sa kanila — nakatipid pa sana kami ng maraming taon.",
     },
   ];
 
   const faqs = [
     {
       question: "Magkano ang consultation fee?",
-      answer: "Ang aming initial consultation ay LIBRE. Walang bayad ang unang pagkikita para mapag-usapan ang inyong legal na concern. Pagkatapos ng consultation, magbibigay kami ng transparent na breakdown ng fees.",
+      answer: "Libre ang first consult — wala kang babayaran para marinig namin ang iyong sitwasyon at malaman kung kaya naming tulungan ka. Pagkatapos, bibigyan ka namin ng malinaw na estimate ng fees. Walang nakubling bayad, walang sorpresa.",
     },
     {
       question: "Gaano katagal ang isang legal case?",
-      answer: "Depende ito sa uri ng kaso. Ang simpleng cases ay maaaring matapos sa ilang buwan, habang ang complex litigation ay maaaring tumagal ng ilang taon. Bibigyan namin kayo ng realistic na timeline pagkatapos ng aming initial assessment.",
+      answer: "Hindi kita lolokohin at sasabing mabilis — matagal ang korte sa Pilipinas. Depende sa kaso, ilang buwan hanggang ilang taon. Pero sasabihin namin sa inyo nang upfront kung ano ang realistic na timeframe, at palagi kaming nag-uupdate para hindi kayo naiwan sa dilim.",
     },
     {
       question: "Ano ang mga dokumento na kailangan para sa annulment?",
-      answer: "Para sa annulment, kailangan ang: marriage certificate, birth certificates ng mga anak (kung mayroon), valid IDs ng magkabilang partido, at anumang supporting documents na nagpapatunay ng grounds for annulment. Makakatulong ang aming team sa pagkolekta ng lahat ng kinakailangang dokumento.",
+      answer: "Ang basic ay marriage certificate, valid IDs, at birth certs ng mga bata kung mayroon. Pero depende rin sa grounds mo — kaya mas mainam na mag-usap muna tayo para malaman exactly kung ano ang kailangan sa inyong specific situation. Hindi one-size-fits-all ang annulment.",
     },
     {
       question: "Pwede ba kayong kumatawan sa lahat ng courts sa Pilipinas?",
-      answer: "Oo, ang aming mga abogado ay licensed na kumatawan sa lahat ng courts sa buong Pilipinas — mula sa Municipal Trial Courts hanggang sa Supreme Court. Mayroon kaming mga kasosyo sa iba't ibang rehiyon para sa mga kaso sa labas ng Metro Manila.",
+      answer: "Oo. IBP member kami at licensed sa buong bansa. Mayroon din kaming mga partner lawyers sa iba't ibang probinsya para sa mga kaso na nasa labas ng Metro Manila — para hindi kayo kailangang mag-travel ng malayo.",
     },
     {
       question: "Paano ang payment terms para sa legal fees?",
-      answer: "Nag-aalok kami ng flexible payment options. Depende sa uri ng kaso, maaaring mag-arrange ng installment payments. Para sa ibang cases, pwedeng contingency basis (bayad lang kapag nanalo). Lahat ng fee arrangements ay nakalagay sa aming engagement letter para sa transparency.",
+      answer: "Hindi namin kayo pinipilit na bayaran ng isang beses. May installment options kami depende sa kaso. May ilang cases din na contingency ang setup — babayaran ka lang kapag nanalo. I-discuss lang natin iyon sa consultation para mahanap ang arrangement na comfortable para sa inyo.",
     },
     {
       question: "Ano ang dapat kong gawin kung may warrant of arrest sa akin?",
-      answer: "Huwag mag-panic. Makipag-ugnayan sa amin AGAD. Mayroon kaming 24/7 emergency line para sa criminal cases. Ang aming team ay kaagad na mag-aasess ng sitwasyon, mag-aayos ng bail kung applicable, at magbibigay ng legal guidance sa bawat hakbang.",
+      answer: "Una — huwag kang mag-post sa social media at huwag kang lumayo sa iyong lugar. Tapos tawagan mo kami agad. May 24/7 emergency line kami para dito. Kailangan mong may abogado bago ka makipag-usap sa kahit sinong pulis o investigator. Iyon ang pinaka-importanteng hakbang.",
     },
   ];
 
@@ -151,7 +151,7 @@ export default function App() {
               </h1>
 
               <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-                Providing quality legal services sa mga Pilipino for over 25 years. We're here para ipagtanggol ang inyong rights at protektahan ang inyong interests.
+                Sa loob ng 25 taon, tinulungan na namin ang libo-libong Pilipino sa kanilang legal na problema — mula sa simpleng kontrata hanggang sa malalaking kaso sa korte. Nandito kami para sa inyo.
               </p>
 
               <div className="flex flex-wrap gap-4 mb-12">
@@ -287,11 +287,11 @@ export default function App() {
               </h2>
 
               <p className="text-gray-700 text-lg mb-6 leading-relaxed">
-                Since 1995, Santos & Reyes Law Offices has been a trusted legal partner ng thousands of Filipinos sa kanilang legal needs.
+                Nagsimula kami bilang isang maliit na opisina sa Makati noong 1995. Ngayon, may mahigit 3,000 na kliyente na ang pinagsilbihan namin — at karamihan sa kanila ay nagrekomenda pa ng kanilang mga pamilya at kaibigan.
               </p>
 
               <p className="text-gray-600 mb-8 leading-relaxed">
-                We're known for our dedication, integrity, at genuine care para sa bawat client. Hindi lang kami lawyers - we're your partners in navigating the law at defending your rights.
+                Hindi kami nagpapanggap na alam namin lahat. Pero kapag tinanggap namin ang inyong kaso, ibig sabihin sineseryoso namin ito. Taos-puso kaming nagtatrabaho para sa bawat kliyente — hindi lang para mabayaran, kundi dahil iyon ang tamang gawin.
               </p>
 
               <div className="space-y-6">

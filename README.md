@@ -1,7 +1,7 @@
 
-  # Lowfirm website
+  # Lawfirm website
 
-  This is a code bundle for Lowfirm website. The original project is available at https://www.figma.com/design/7J0WeKshwS92NgMDMiQsLm/Lowfirm-website.
+  This is a code bundle for Lawfirm website. The original project is available at https://www.figma.com/design/7J0WeKshwS92NgMDMiQsLm/Lowfirm-website.
 
   ## Running the code
 
